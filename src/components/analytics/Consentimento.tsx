@@ -2,11 +2,12 @@
 
 import Link from "next/link";
 import { useEffect, useState } from "react";
-import { enviarPendentes, origemDaVisita } from "@/lib/analytics";
+import { ADS_ID, enviarPendentes, origemDaVisita } from "@/lib/analytics";
 
 const GA_ID = process.env.NEXT_PUBLIC_GA_ID;
 const CHAVE = "monaliza-consentimento";
 
+/** Carrega o gtag (GA4 e/ou Google Ads). Só roda depois do "Aceitar". */
 function carregarGA(id: string) {
   if (document.getElementById("ga4")) return;
   const s = document.createElement("script");
@@ -21,36 +22,40 @@ function carregarGA(id: string) {
     w.dataLayer.push(arguments);
   };
   w.gtag("js", new Date());
-  w.gtag("config", id, { anonymize_ip: true });
+  if (GA_ID) w.gtag("config", GA_ID, { anonymize_ip: true });
+  if (ADS_ID) w.gtag("config", ADS_ID); // Google Ads: mede o contato vindo dos anúncios
   enviarPendentes();
 }
 
+/** Primeira tag a carregar (o gtag.js serve para as duas). Vazio = sem rastreamento, sem aviso. */
+const TAG = GA_ID || ADS_ID;
+
 /**
- * Aviso de cookies. Só existe se houver NEXT_PUBLIC_GA_ID: sem rastreamento,
- * não há o que consentir e nada aparece. O GA4 só carrega depois do "Aceitar".
+ * Aviso de cookies. Só existe se houver GA4 ou Google Ads: sem rastreamento,
+ * não há o que consentir e nada aparece. Nada carrega antes do "Aceitar".
  */
 export function Consentimento() {
   const [visivel, setVisivel] = useState(false);
 
   useEffect(() => {
-    if (!GA_ID) return;
+    if (!TAG) return;
     origemDaVisita(); // grava de onde a pessoa veio já na primeira página
     let escolha: string | null = null;
     try {
       escolha = localStorage.getItem(CHAVE);
     } catch {}
-    if (escolha === "aceito") carregarGA(GA_ID);
+    if (escolha === "aceito") carregarGA(TAG);
     // eslint-disable-next-line react-hooks/set-state-in-effect
     else if (escolha !== "recusado") setVisivel(true);
   }, []);
 
-  if (!GA_ID || !visivel) return null;
+  if (!TAG || !visivel) return null;
 
   function decidir(aceito: boolean) {
     try {
       localStorage.setItem(CHAVE, aceito ? "aceito" : "recusado");
     } catch {}
-    if (aceito && GA_ID) carregarGA(GA_ID);
+    if (aceito && TAG) carregarGA(TAG);
     setVisivel(false);
   }
 
@@ -61,7 +66,7 @@ export function Consentimento() {
       className="fixed inset-x-3 bottom-[calc(var(--barra-mobile)+0.75rem)] z-[60] mx-auto max-w-xl border border-linha-escura bg-abismo p-5 text-gelo shadow-2xl md:bottom-6"
     >
       <p className="text-sm leading-relaxed text-nevoa">
-        Usamos cookies de medição (Google Analytics) para entender como o site é usado. Você pode aceitar ou recusar.{" "}
+        Usamos cookies de medição e de anúncios (Google) para entender como o site é usado e quais anúncios trazem contato. Você pode aceitar ou recusar.{" "}
         <Link href="/politica-de-privacidade" className="text-agua underline">
           Saiba mais
         </Link>

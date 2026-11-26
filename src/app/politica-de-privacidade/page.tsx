@@ -1,3 +1,4 @@
+import { ADS_ID } from "@/lib/analytics";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { empresa } from "@/config/empresa";
@@ -17,10 +18,11 @@ const migalhas = [
 ];
 
 /** Atualize a data sempre que o texto mudar. */
-const atualizadaEm = "17 de novembro de 2026";
+const atualizadaEm = "26 de novembro de 2026";
 
 export default function Privacidade() {
   const temAnalytics = Boolean(process.env.NEXT_PUBLIC_GA_ID);
+  const temAds = Boolean(ADS_ID);
   return (
     <>
       <JsonLd data={schemaBreadcrumb(migalhas)} />
@@ -69,7 +71,15 @@ export default function Privacidade() {
                 quais canais trazem visitas, o site guarda durante a visita a origem do acesso (por exemplo, “veio do
                 Google”) e a primeira página aberta; isso só é enviado ao Analytics se você aceitar e não identifica você.
               </p>
-            ) : (
+            ) : null}
+            {temAds && (
+              <p>
+                Com o mesmo aceite, o site usa a tag do Google Ads para saber se um clique no WhatsApp ou no botão de ligar
+                veio de um anúncio da Monaliza. Isso cria o cookie <code>_gcl_au</code> (até 90 dias) e serve só para medir os
+                anúncios. Se você recusar, ele não é criado.
+              </p>
+            )}
+            {!temAnalytics && !temAds && (
               <p>
                 No momento o site não usa cookies de medição nem de publicidade. Se isso mudar, um aviso pedirá o seu
                 consentimento antes de qualquer cookie não essencial ser gravado.
