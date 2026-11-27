@@ -42,7 +42,7 @@ export const metadata: Metadata = {
     template: `%s | ${empresa.nome}`,
   },
   description:
-    "Desentupimento de esgoto, pia, vaso e ralo, hidrojateamento e limpeza de caixa de gordura em Curitiba e região. Atendimento 24 horas com valor combinado antes.",
+    "Desentupimento de esgoto, pia, vaso e ralo, hidrojateamento, caixa de gordura e limpa-fossa em Curitiba e região. Atendimento 24 horas com valor combinado antes.",
   applicationName: empresa.nome,
   formatDetection: { telephone: false, email: false, address: false },
   openGraph: { locale: "pt_BR", type: "website", siteName: empresa.nome },

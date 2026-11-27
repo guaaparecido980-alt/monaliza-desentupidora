@@ -43,7 +43,8 @@ export type IlustracaoChave =
   | "vaso"
   | "ralo"
   | "gordura"
-  | "hidrojato";
+  | "hidrojato"
+  | "fossa";
 
 const msg = (servico: string) =>
   `Olá! Vim pelo site da Monaliza e preciso de ${servico}. Pode me passar um orçamento?`;
@@ -375,21 +376,22 @@ export const servicos: Servico[] = [
     nomeCurto: "Caixa de gordura",
     tituloSeo: "Limpeza de caixa de gordura em Curitiba e região",
     descricaoSeo:
-      "Caixa de gordura cheia, com cheiro ou transbordando? Limpeza para casas, condomínios e restaurantes em Curitiba e região, 24h, sem parar sua cozinha.",
+      "Caixa de gordura cheia ou com cheiro? Limpeza para residências, prédios, restaurantes, hospitais e indústrias em Curitiba e região, 24 horas.",
     h1: "Limpeza de caixa de gordura",
     problema: "Caixa cheia, cheiro forte no quintal, pia da cozinha voltando.",
     resumo:
       "A caixa de gordura existe para segurar o que entope a rede. Quando enche, ela para de funcionar. Esvaziamos, limpamos e deixamos pronta para trabalhar.",
     intro: [
       "A caixa de gordura fica entre a pia da cozinha e o esgoto e tem uma função simples: dar tempo para a gordura esfriar e boiar, para que só a água siga em frente. Com o uso, a camada de gordura e o lodo do fundo vão crescendo até ocupar a caixa toda. A partir daí, a gordura passa direto para a rede, a pia começa a escoar devagar e o cheiro aparece no quintal ou na área de serviço.",
-      "Em restaurantes, lanchonetes e padarias, a caixa enche muito mais rápido e precisa de limpeza com frequência. Em condomínios, uma caixa coletiva cheia afeta vários apartamentos ao mesmo tempo. A Monaliza faz a limpeza completa e informa o estado da caixa para você planejar a próxima.",
+      "Em restaurantes, hospitais e indústrias com cozinha, a caixa enche muito mais rápido e precisa de limpeza com frequência. Em prédios e condomínios, uma caixa coletiva cheia afeta vários apartamentos ao mesmo tempo. A Monaliza faz a limpeza completa e informa o estado da caixa para você planejar a próxima.",
     ],
     resolve: [
       "Caixa de gordura cheia ou transbordando",
       "Cheiro forte de gordura e esgoto na área externa",
       "Pia da cozinha lenta por causa da caixa saturada",
       "Limpeza periódica de caixas de restaurantes e cozinhas industriais",
-      "Caixas coletivas de condomínios",
+      "Caixas coletivas de prédios e condomínios",
+      "Caixas de hospitais e de indústrias",
     ],
     sinais: [
       "Camada grossa e dura de gordura visível ao abrir a tampa",
@@ -426,7 +428,7 @@ export const servicos: Servico[] = [
         "Em cozinhas comerciais, combine uma limpeza periódica em vez de esperar transbordar.",
       ],
     },
-    publico: "Restaurantes, lanchonetes, padarias, condomínios e residências.",
+    publico: "Residências, prédios, restaurantes, hospitais e indústrias.",
     faq: [
       {
         pergunta: "De quanto em quanto tempo limpar a caixa de gordura?",
@@ -529,6 +531,85 @@ export const servicos: Servico[] = [
     mensagemWhatsApp: msg("hidrojateamento"),
     ilustracao: "hidrojato",
     palavraChave: "hidrojateamento Curitiba",
+  },
+  {
+    slug: "limpeza-de-fossa",
+    nome: "Limpeza de fossa",
+    nomeCurto: "Fossa",
+    tituloSeo: "Limpa-fossa em Curitiba: limpeza de fossa séptica",
+    descricaoSeo:
+      "Fossa cheia, cheiro no quintal ou vaso descendo devagar? Limpeza de fossa séptica com caminhão limpa-fossa em Curitiba e região, 24 horas.",
+    h1: "Limpeza de fossa séptica",
+    problema: "Fossa cheia, cheiro forte no terreno, vasos e ralos descendo devagar.",
+    resumo:
+      "A fossa séptica guarda o lodo do esgoto do imóvel e precisa ser esvaziada de tempos em tempos. Fazemos a limpeza com caminhão limpa-fossa.",
+    intro: [
+      "Onde não há rede pública de esgoto, ou onde o imóvel foi construído com fossa, todo o esgoto passa por ela. Lá dentro, a parte sólida assenta no fundo e vira lodo, a gordura e a espuma ficam por cima e o líquido segue adiante. Com o tempo, o lodo ocupa o espaço da fossa e ela deixa de funcionar: o esgoto começa a voltar pelos ralos, o vaso desce devagar e o cheiro aparece no terreno.",
+      "A Monaliza faz a limpeza com caminhão limpa-fossa, que aspira o conteúdo pela tampa da fossa. Atendemos residências, prédios, restaurantes, hospitais e indústrias em Curitiba e região, 24 horas.",
+    ],
+    resolve: [
+      "Fossa séptica cheia ou transbordando",
+      "Esgoto voltando pelos ralos e vasos do imóvel",
+      "Cheiro forte de esgoto no quintal ou perto da tampa",
+      "Limpeza periódica de fossas de prédios, restaurantes, hospitais e indústrias",
+    ],
+    sinais: [
+      "Vasos e ralos de todo o imóvel descendo devagar ao mesmo tempo",
+      "Cheiro de esgoto no terreno, principalmente perto da tampa",
+      "Chão úmido ou esgoto aparecendo na superfície perto da fossa",
+      "Muito tempo desde a última limpeza, ou ninguém sabe quando foi",
+    ],
+    procedimento: [
+      {
+        titulo: "Localização e avaliação",
+        texto: "O técnico localiza a tampa, abre a fossa e avalia o nível de lodo e o acesso para o caminhão.",
+      },
+      {
+        titulo: "Valor antes",
+        texto: "Você recebe o valor da limpeza antes do início.",
+      },
+      {
+        titulo: "Esvaziamento com caminhão",
+        texto: "A mangueira do caminhão limpa-fossa entra pela tampa e aspira o lodo e o líquido acumulados.",
+      },
+      {
+        titulo: "Fechamento e orientação",
+        texto: "Fossa fechada, área limpa e uma orientação sobre quando fazer a próxima limpeza para o seu uso.",
+      },
+    ],
+    prevencao: {
+      titulo: "Para a fossa durar mais entre uma limpeza e outra",
+      itens: [
+        "Não jogue gordura, óleo de cozinha, lenço umedecido, absorvente ou fio dental no vaso e na pia.",
+        "Evite despejar produtos químicos fortes, como soda cáustica, em grande quantidade: eles atrapalham a decomposição dentro da fossa.",
+        "Anote a data de cada limpeza para saber quando fazer a próxima.",
+      ],
+    },
+    publico: "Residências, prédios, restaurantes, hospitais e indústrias.",
+    faq: [
+      {
+        pergunta: "De quanto em quanto tempo limpar a fossa?",
+        resposta:
+          "Depende do tamanho da fossa e de quantas pessoas usam o imóvel. Na limpeza, o técnico avalia o acúmulo e sugere uma frequência para o seu caso.",
+      },
+      {
+        pergunta: "Vocês atendem prédios, hospitais e indústrias?",
+        resposta: "Sim. Atendemos residências, prédios, restaurantes, hospitais e indústrias em Curitiba e região.",
+      },
+      {
+        pergunta: "E se eu não souber onde fica a tampa da fossa?",
+        resposta:
+          "Avise no contato. O técnico ajuda a localizar a tampa antes da limpeza. Se ela estiver coberta por terra ou piso, é preciso descobrir o acesso primeiro.",
+      },
+      {
+        pergunta: "Atendem à noite e no fim de semana?",
+        resposta: "Sim. O atendimento da Monaliza funciona 24 horas, todos os dias.",
+      },
+    ],
+    relacionados: ["desentupimento-de-esgoto", "limpeza-de-caixa-de-gordura", "hidrojateamento"],
+    mensagemWhatsApp: msg("limpeza de fossa"),
+    ilustracao: "fossa",
+    palavraChave: "limpa fossa Curitiba",
   },
 ];
 

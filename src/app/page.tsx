@@ -11,7 +11,7 @@ import { BotaoContato, Seta } from "@/components/ui/BotaoContato";
 import { TituloSecao, ListaFaq, ChamadaFinal } from "@/components/ui/Blocos";
 
 const descricao =
-  "Desentupidora em Curitiba e região, 24 horas: esgoto, pia, vaso, ralo, caixa de gordura e hidrojateamento. Valor combinado antes do serviço.";
+  "Desentupidora em Curitiba e região, 24 horas: esgoto, pia, vaso, ralo, caixa de gordura, fossa e hidrojateamento. Valor combinado antes do serviço.";
 
 export const metadata: Metadata = meta({
   titulo: `Desentupidora em Curitiba 24 horas | ${empresa.nome}`,

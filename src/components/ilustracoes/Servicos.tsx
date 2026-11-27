@@ -129,6 +129,28 @@ function Hidrojato({ className }: P) {
 }
 
 
+function Fossa({ className }: P) {
+  return (
+    <Svg className={className} rotulo="Fossa séptica em corte com lodo no fundo e mangueira do caminhão limpa-fossa pela tampa">
+      <path className="t2" d="M8 50 H232" />
+      <text className="cota" x="10" y="44">TERRENO</text>
+      <path className="t" d="M70 50 V150 H186 V50" />
+      <path className="t" d="M114 50 v-10 h30 v10" />
+      <text className="cota" x="148" y="36">TAMPA</text>
+      <Cano d="M8 78 H74" w={12} />
+      <path className="t" d="M129 30 V120" strokeWidth="5" />
+      <path className="t" d="M129 30 q0 -18 -20 -18 H40" strokeWidth="5" />
+      <text className="cota" x="40" y="10">CAMINHÃO</text>
+      <path className="t2" d="M72 70 H184" />
+      <path className="agua" d="M74 96 H182" data-fluxo />
+      <rect x="72" y="124" width="112" height="24" fill="var(--color-sinal)" opacity=".85" data-acumulo />
+      <text className="cota" x="192" y="72">ESCUMA</text>
+      <text className="cota" x="192" y="140">LODO</text>
+      <text className="cota" x="12" y="72">ESGOTO</text>
+    </Svg>
+  );
+}
+
 const mapa: Record<IlustracaoChave, (p: P) => React.ReactElement> = {
   esgoto: Esgoto,
   pia: Pia,
@@ -136,6 +158,7 @@ const mapa: Record<IlustracaoChave, (p: P) => React.ReactElement> = {
   ralo: Ralo,
   gordura: Gordura,
   hidrojato: Hidrojato,
+  fossa: Fossa,
 };
 
 export function IlustracaoServico({ chave, className }: { chave: IlustracaoChave; className?: string }) {

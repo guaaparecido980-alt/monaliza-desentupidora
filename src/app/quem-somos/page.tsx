@@ -71,7 +71,7 @@ export default function QuemSomos() {
             </p>
             <p>
               O trabalho vai do ralo do box à rede que leva o esgoto até a rua: desentupimento de pia, vaso, ralo e esgoto,
-              limpeza de caixa de gordura e hidrojateamento da rede.
+              limpeza de caixa de gordura, limpeza de fossa com caminhão limpa-fossa e hidrojateamento da rede.
               {empresa.atende24h && " O atendimento funciona 24 horas, todos os dias, porque entupimento não espera horário comercial."}
             </p>
             <p>

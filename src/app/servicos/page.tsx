@@ -9,7 +9,7 @@ import { BotaoContato, Seta } from "@/components/ui/BotaoContato";
 import { Migalhas, ChamadaFinal } from "@/components/ui/Blocos";
 
 const descricao =
-  "Serviços da Monaliza em Curitiba e região: desentupimento de esgoto, pia, vaso e ralo, caixa de gordura e hidrojateamento.";
+  "Serviços da Monaliza em Curitiba e região: desentupimento de esgoto, pia, vaso e ralo, caixa de gordura, limpeza de fossa e hidrojateamento.";
 
 export const metadata: Metadata = meta({
   titulo: "Serviços de desentupimento em Curitiba",
