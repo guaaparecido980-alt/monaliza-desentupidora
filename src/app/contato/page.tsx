@@ -9,7 +9,7 @@ import { FormularioAtendimento } from "@/components/formulario/FormularioAtendim
 import { IconeWhats, Seta } from "@/components/ui/BotaoContato";
 
 const descricao =
-  "Fale com a Monaliza: atendimento 24 horas para desentupimento, hidrojateamento, caixa de gordura ou vazamento em Curitiba e região, por WhatsApp ou ligação.";
+  "Fale com a Monaliza: desentupimento, hidrojateamento e caixa de gordura 24 horas em Curitiba e região, por WhatsApp ou ligação.";
 
 export const metadata: Metadata = meta({ titulo: "Contato e orçamento", descricao, caminho: "/contato" });
 

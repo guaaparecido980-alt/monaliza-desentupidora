@@ -9,7 +9,7 @@ import { BotaoContato, Seta } from "@/components/ui/BotaoContato";
 import { Migalhas, ChamadaFinal } from "@/components/ui/Blocos";
 
 const descricao =
-  "Serviços da Monaliza em Curitiba e região: desentupimento de esgoto, pia, vaso e ralo, caixa de gordura, hidrojateamento, caça-vazamento e encanador.";
+  "Serviços da Monaliza em Curitiba e região: desentupimento de esgoto, pia, vaso e ralo, caixa de gordura e hidrojateamento.";
 
 export const metadata: Metadata = meta({
   titulo: "Serviços de desentupimento em Curitiba",
@@ -49,7 +49,7 @@ export default function Servicos() {
             <div className="lg:col-span-8">
               <p className="anot text-agua">Catálogo · {servicos.length} serviços</p>
               <h1 id="titulo-pagina" className="display mt-5 text-[clamp(2.8rem,8vw,6.5rem)] text-gelo">
-                Serviços de desentupimento <span className="text-agua">e hidráulica</span>
+                Serviços de <span className="text-agua">desentupimento</span>
               </h1>
             </div>
             <p className="lead text-nevoa lg:col-span-4">

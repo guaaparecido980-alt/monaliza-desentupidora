@@ -58,7 +58,7 @@ export function schemaEmpresa() {
       name: c,
       containedInPlace: { "@type": "State", name: "Paraná" },
     })),
-    knowsAbout: ["Desentupimento", "Hidrojateamento", "Limpeza de caixa de gordura", "Caça-vazamento"],
+    knowsAbout: ["Desentupimento", "Hidrojateamento", "Limpeza de caixa de gordura", "Limpeza de rede de esgoto"],
   };
   if (empresa.atende24h) {
     base.openingHoursSpecification = {

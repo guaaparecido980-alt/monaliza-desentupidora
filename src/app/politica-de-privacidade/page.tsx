@@ -42,7 +42,7 @@ export default function Privacidade() {
             <h2>1. Quem somos</h2>
             <p>
               Este site pertence à {empresa.nome}
-              {empresa.cnpj ? `, CNPJ ${empresa.cnpj}` : ""}, que presta serviços de desentupimento e hidráulica em Curitiba e
+              {empresa.cnpj ? `, CNPJ ${empresa.cnpj}` : ""}, que presta serviços de desentupimento e limpeza de redes de esgoto em Curitiba e
               região. Esta política explica quais dados o site recebe e o que é feito com eles, conforme a Lei nº 13.709/2018
               (LGPD).
             </p>

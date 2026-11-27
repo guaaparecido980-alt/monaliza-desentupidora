@@ -128,40 +128,6 @@ function Hidrojato({ className }: P) {
   );
 }
 
-function Vazamento({ className }: P) {
-  return (
-    <Svg className={className} rotulo="Parede em corte com vazamento oculto e pontos de investigação">
-      <path className="t" d="M70 10 V170 M110 10 V170" />
-      <path className="t2" d="M74 20 l32 18 M74 60 l32 18 M74 100 l32 18 M74 140 l32 18" />
-      <Cano d="M90 10 V170" w={12} />
-      <path d="M96 92 c6 4 8 10 4 14 c-4 4 -10 0 -8 -6 Z" fill="var(--color-agua)" data-gota />
-      <circle className="t2" cx="90" cy="96" r="22" data-onda />
-      <circle className="t2" cx="90" cy="96" r="38" data-onda />
-      <circle className="sinal" cx="90" cy="96" r="3.5" />
-      <text className="cota" x="134" y="92">PONTO</text>
-      <text className="cota" x="134" y="104">LOCALIZADO</text>
-      <path className="t" d="M130 98 H116" />
-      <text className="cota" x="134" y="40">ABERTURA SÓ</text>
-      <text className="cota" x="134" y="52">NO TRECHO</text>
-    </Svg>
-  );
-}
-
-function Encanador({ className }: P) {
-  return (
-    <Svg className={className} rotulo="Torneira e registro com conexões hidráulicas">
-      <Cano d="M8 120 H100 V60 H150" w={12} />
-      <path className="t" d="M150 52 h14 v16 h-14 Z" />
-      <path className="t" d="M164 56 h30 q12 0 12 12 v14" />
-      <path className="t" d="M150 44 h14 M157 44 v8" />
-      <circle className="t" cx="60" cy="120" r="12" />
-      <path className="t" d="M60 108 v-14 M50 94 h20" />
-      <path className="agua" d="M206 90 v18" data-gota-linha />
-      <text className="cota" x="40" y="150">REGISTRO</text>
-      <text className="cota" x="168" y="130">TORNEIRA</text>
-    </Svg>
-  );
-}
 
 const mapa: Record<IlustracaoChave, (p: P) => React.ReactElement> = {
   esgoto: Esgoto,
@@ -170,8 +136,6 @@ const mapa: Record<IlustracaoChave, (p: P) => React.ReactElement> = {
   ralo: Ralo,
   gordura: Gordura,
   hidrojato: Hidrojato,
-  vazamento: Vazamento,
-  encanador: Encanador,
 };
 
 export function IlustracaoServico({ chave, className }: { chave: IlustracaoChave; className?: string }) {

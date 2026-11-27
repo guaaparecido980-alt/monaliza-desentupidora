@@ -43,9 +43,7 @@ export type IlustracaoChave =
   | "vaso"
   | "ralo"
   | "gordura"
-  | "hidrojato"
-  | "vazamento"
-  | "encanador";
+  | "hidrojato";
 
 const msg = (servico: string) =>
   `Olá! Vim pelo site da Monaliza e preciso de ${servico}. Pode me passar um orçamento?`;
@@ -207,7 +205,7 @@ export const servicos: Servico[] = [
           "Sim. O atendimento é 24 horas, então dá para agendar depois que a cozinha fecha e não atrapalhar o serviço.",
       },
     ],
-    relacionados: ["limpeza-de-caixa-de-gordura", "desentupimento-de-ralo", "encanador"],
+    relacionados: ["limpeza-de-caixa-de-gordura", "desentupimento-de-ralo", "hidrojateamento"],
     mensagemWhatsApp: msg("desentupir uma pia"),
     ilustracao: "pia",
     palavraChave: "desentupir pia Curitiba",
@@ -286,7 +284,7 @@ export const servicos: Servico[] = [
         resposta: "Vamos. O atendimento da Monaliza funciona 24 horas, todos os dias, inclusive feriados.",
       },
     ],
-    relacionados: ["desentupimento-de-esgoto", "desentupimento-de-ralo", "encanador"],
+    relacionados: ["desentupimento-de-esgoto", "desentupimento-de-ralo", "desentupimento-de-pia"],
     mensagemWhatsApp: msg("desentupir um vaso sanitário"),
     ilustracao: "vaso",
     palavraChave: "desentupir vaso sanitário Curitiba",
@@ -531,165 +529,6 @@ export const servicos: Servico[] = [
     mensagemWhatsApp: msg("hidrojateamento"),
     ilustracao: "hidrojato",
     palavraChave: "hidrojateamento Curitiba",
-  },
-  {
-    slug: "caca-vazamento",
-    nome: "Caça-vazamento",
-    nomeCurto: "Caça-vazamento",
-    tituloSeo: "Caça-vazamento em Curitiba: conta de água alta?",
-    descricaoSeo:
-      "Conta de água subiu sem explicação, mancha na parede ou piso úmido? A Monaliza localiza vazamentos escondidos em Curitiba e região, quebrando só o necessário.",
-    h1: "Caça-vazamento: localização de vazamentos ocultos",
-    problema: "Conta de água alta, mancha de umidade, hidrômetro girando com tudo fechado.",
-    resumo:
-      "Vazamento escondido dentro da parede ou debaixo do piso. Encontramos o ponto antes de abrir qualquer coisa, para a obra ser do tamanho do problema.",
-    intro: [
-      "Nem todo vazamento pinga onde dá para ver. Muitos estão dentro da parede, debaixo do piso ou na tubulação que vem do hidrômetro até a casa. Os sintomas aparecem aos poucos: a conta de água sobe sem mudança nos hábitos, surge uma mancha que cresce na parede, o rodapé estufa, o piso fica frio e úmido num ponto específico.",
-      "Quebrar paredes 'para procurar' é caro e demorado. O caça-vazamento da Monaliza faz o caminho inverso: primeiro confirma se existe vazamento, depois isola em qual trecho ele está e só então indica onde abrir. A abertura fica do tamanho do conserto, e não do tamanho da dúvida.",
-    ],
-    resolve: [
-      "Conta de água alta sem motivo aparente",
-      "Manchas de umidade e mofo que voltam depois da pintura",
-      "Piso úmido, rodapé estufado ou azulejo soltando",
-      "Hidrômetro girando com todas as torneiras fechadas",
-      "Infiltração em apartamento vizinho de baixo",
-    ],
-    sinais: [
-      "O consumo na conta mudou e a rotina da casa não",
-      "Barulho de água correndo com tudo fechado",
-      "Mancha que cresce, mesmo em tempo seco",
-      "Caixa d'água enchendo o tempo todo",
-    ],
-    procedimento: [
-      {
-        titulo: "Confirmação do vazamento",
-        texto:
-          "Com todos os pontos de consumo fechados, o técnico observa o hidrômetro e a caixa d'água para confirmar se há perda de água e de qual rede ela vem.",
-      },
-      {
-        titulo: "Isolamento do trecho",
-        texto:
-          "Registros e trechos são testados um a um até restar o segmento onde está a perda. Os instrumentos usados variam conforme o caso.",
-      },
-      {
-        titulo: "Indicação do ponto e valor",
-        texto:
-          "Você recebe a localização provável do vazamento e o valor do reparo antes de qualquer abertura.",
-      },
-      {
-        titulo: "Reparo e teste",
-        texto:
-          "Com sua aprovação, a abertura é feita no ponto indicado, o trecho é consertado e a rede é testada novamente para confirmar que a perda parou.",
-      },
-    ],
-    prevencao: {
-      titulo: "Teste rápido que você pode fazer hoje",
-      itens: [
-        "Feche todas as torneiras e registros de consumo, sem fechar o registro geral.",
-        "Anote os números do hidrômetro e espere cerca de uma hora sem usar água.",
-        "Se os números mudaram, há chance de vazamento. Chame a Monaliza.",
-      ],
-    },
-    publico: "Residências, apartamentos, condomínios e comércios.",
-    faq: [
-      {
-        pergunta: "Vai precisar quebrar parede?",
-        resposta:
-          "Para consertar o cano, normalmente sim, mas só no ponto do vazamento. O objetivo da localização é justamente evitar quebrar 'no escuro'.",
-      },
-      {
-        pergunta: "A mancha está no teto do vizinho. Vocês ajudam?",
-        resposta:
-          "Sim. A investigação mostra se a origem é na tubulação do seu apartamento, do vizinho ou da área comum, o que ajuda a resolver a questão com o condomínio.",
-      },
-      {
-        pergunta: "Quanto tempo leva para achar o vazamento?",
-        resposta:
-          "Depende do tamanho da rede e do acesso aos registros. O técnico informa a estimativa depois da avaliação inicial.",
-      },
-    ],
-    relacionados: ["encanador", "desentupimento-de-esgoto", "hidrojateamento"],
-    mensagemWhatsApp: msg("localizar um vazamento (caça-vazamento)"),
-    ilustracao: "vazamento",
-    palavraChave: "caça-vazamento Curitiba",
-  },
-  {
-    slug: "encanador",
-    nome: "Encanador",
-    nomeCurto: "Encanador",
-    tituloSeo: "Encanador em Curitiba para reparos hidráulicos",
-    descricaoSeo:
-      "Torneira pingando, registro com defeito, cano rompido ou troca de sifão e válvula? Encanador da Monaliza em Curitiba e região, com atendimento 24 horas.",
-    h1: "Encanador para reparos hidráulicos",
-    problema: "Torneira pingando, registro travado, cano rompido, peça para trocar.",
-    resumo:
-      "Os consertos do dia a dia da rede de água e esgoto: torneiras, registros, sifões, válvulas, conexões e trechos de cano.",
-    intro: [
-      "Nem todo problema hidráulico é entupimento. Uma torneira que pinga a noite toda, um registro que não fecha direito, uma válvula de descarga disparando, um sifão rachado molhando o armário: são consertos menores, mas que desperdiçam água e, se ficarem para depois, viram infiltração.",
-      "O encanador da Monaliza atende esses reparos em casas, apartamentos e comércios de Curitiba e região. Quando o atendimento começa por um entupimento e aparece uma peça danificada, o mesmo técnico pode resolver os dois na mesma visita, com o valor combinado antes.",
-    ],
-    resolve: [
-      "Torneiras e misturadores pingando",
-      "Registros travados ou que não vedam",
-      "Válvula e caixa de descarga com defeito",
-      "Troca de sifão, flexíveis e conexões",
-      "Reparo de trechos de cano rompidos",
-    ],
-    sinais: [
-      "Gotejamento constante em torneira ou chuveiro",
-      "Descarga que fica correndo depois de acionada",
-      "Armário da pia úmido ou com cheiro de mofo",
-      "Registro que precisa de força para girar",
-    ],
-    procedimento: [
-      {
-        titulo: "Avaliação do defeito",
-        texto: "O técnico verifica a peça ou o trecho com problema e o estado das conexões ao redor.",
-      },
-      {
-        titulo: "Valor e peças",
-        texto:
-          "Você recebe o valor do serviço e a indicação das peças necessárias antes de qualquer troca.",
-      },
-      {
-        titulo: "Reparo",
-        texto: "Troca ou conserto com vedação adequada para o tipo de conexão.",
-      },
-      {
-        titulo: "Teste de estanqueidade",
-        texto: "Água aberta e conexões observadas para garantir que não há gotejamento.",
-      },
-    ],
-    prevencao: {
-      titulo: "Pequenos cuidados que evitam conserto",
-      itens: [
-        "Não force registros e torneiras ao fechar: o excesso de aperto desgasta a vedação.",
-        "Olhe embaixo da pia de vez em quando: umidade no armário é o primeiro sinal de vazamento.",
-        "Descarga correndo sem parar pode gastar muita água: trate logo.",
-      ],
-    },
-    publico: "Residências, apartamentos, escritórios e comércios.",
-    faq: [
-      {
-        pergunta: "Vocês trazem as peças?",
-        resposta:
-          "As peças necessárias são indicadas no orçamento. Combine com o técnico se elas serão fornecidas pela Monaliza ou compradas por você.",
-      },
-      {
-        pergunta: "Atendem só emergência ou também conserto simples?",
-        resposta:
-          "Os dois. Um conserto simples, como trocar o reparo de uma torneira, também pode ser agendado.",
-      },
-      {
-        pergunta: "O encanador faz instalação nova?",
-        resposta:
-          "Fale com a gente pelo contato descrevendo o que precisa. O técnico avalia se o serviço está dentro do que a Monaliza executa.",
-      },
-    ],
-    relacionados: ["caca-vazamento", "desentupimento-de-pia", "desentupimento-de-vaso-sanitario"],
-    mensagemWhatsApp: msg("um encanador"),
-    ilustracao: "encanador",
-    palavraChave: "encanador Curitiba",
   },
 ];
 

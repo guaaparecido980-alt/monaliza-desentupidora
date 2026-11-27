@@ -18,7 +18,7 @@ export function Rodape() {
             <Emblema comTexto titulo={empresa.nome} />
           </div>
           <p className="mt-6 max-w-xs text-[0.95rem] text-nevoa">
-            Desentupimento e serviços hidráulicos em Curitiba e região metropolitana.
+            Desentupimento, hidrojateamento e limpeza de redes de esgoto em Curitiba e região metropolitana.
             {empresa.atende24h && " Atendimento 24 horas, todos os dias."}
           </p>
         </div>

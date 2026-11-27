@@ -11,7 +11,7 @@ import { BotaoContato, Seta } from "@/components/ui/BotaoContato";
 import { TituloSecao, ListaFaq, ChamadaFinal } from "@/components/ui/Blocos";
 
 const descricao =
-  "Desentupidora em Curitiba e região, 24 horas: esgoto, pia, vaso, ralo, caixa de gordura, hidrojateamento e caça-vazamento. Valor combinado antes do serviço.";
+  "Desentupidora em Curitiba e região, 24 horas: esgoto, pia, vaso, ralo, caixa de gordura e hidrojateamento. Valor combinado antes do serviço.";
 
 export const metadata: Metadata = meta({
   titulo: `Desentupidora em Curitiba 24 horas | ${empresa.nome}`,
@@ -26,7 +26,7 @@ const sinais = [
   { t: "Cheiro que volta", d: "Odor de esgoto que reaparece mesmo depois da limpeza." },
   { t: "Retorno pelo ralo", d: "Água suja subindo no térreo quando alguém usa o banheiro de cima." },
   { t: "Caixa transbordando", d: "Caixa de gordura ou de inspeção cheia, com marca nas bordas." },
-  { t: "Conta de água alta", d: "Consumo maior sem mudança na rotina: pode ser vazamento oculto." },
+  { t: "Entupimento que volta", d: "O mesmo ponto entope de novo poucas semanas depois de desentupido." },
 ];
 
 export default function Inicio() {

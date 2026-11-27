@@ -9,7 +9,7 @@ import { Migalhas, TituloSecao, ChamadaFinal } from "@/components/ui/Blocos";
 import { Seta } from "@/components/ui/BotaoContato";
 
 const descricao =
-  "Conheça a Monaliza: desentupimento e hidráulica em Curitiba e região, com atendimento 24 horas, valor combinado antes e equipe identificada.";
+  "Conheça a Monaliza: desentupimento e limpeza de redes de esgoto em Curitiba e região, com atendimento 24 horas, valor combinado antes e equipe identificada.";
 
 export const metadata: Metadata = meta({ titulo: "Quem somos", descricao, caminho: "/quem-somos" });
 
@@ -62,16 +62,16 @@ export default function QuemSomos() {
       <section aria-labelledby="titulo-quem">
         <div className="wrap grid gap-14 py-20 md:py-28 lg:grid-cols-12">
           <div className="lg:col-span-5">
-            <TituloSecao id="titulo-quem" anot="A Monaliza" titulo="Desentupimento e hidráulica em Curitiba e região" />
+            <TituloSecao id="titulo-quem" anot="A Monaliza" titulo="Desentupimento em Curitiba e região" />
           </div>
           <div className="texto-corrido lead text-grafite lg:col-span-6 lg:col-start-7">
             <p>
-              A Monaliza Desentupidora resolve entupimentos e problemas hidráulicos em casas, apartamentos, condomínios e
+              A Monaliza Desentupidora resolve entupimentos e limpa redes de esgoto em casas, apartamentos, condomínios e
               empresas de {listaCidades()}.
             </p>
             <p>
               O trabalho vai do ralo do box à rede que leva o esgoto até a rua: desentupimento de pia, vaso, ralo e esgoto,
-              limpeza de caixa de gordura, hidrojateamento, localização de vazamentos e reparos de encanador.
+              limpeza de caixa de gordura e hidrojateamento da rede.
               {empresa.atende24h && " O atendimento funciona 24 horas, todos os dias, porque entupimento não espera horário comercial."}
             </p>
             <p>
