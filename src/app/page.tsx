@@ -49,7 +49,7 @@ export default function Inicio() {
               )}
             </h1>
             <p className="lead mt-7 max-w-[34rem] text-nevoa" data-hero-sub>
-              Esgoto, pia, vaso, ralo, caixa de gordura e hidrojateamento. A Monaliza encontra onde o fluxo parou,
+              Esgoto, pia, vaso, ralo, calha, caixa de gordura, fossa e hidrojateamento, para casas, prédios e empresas. A Monaliza encontra onde o fluxo parou,
               combina o valor com você e só então começa o serviço.
             </p>
             <div className="mt-9 flex flex-col gap-3 xs:flex-row xs:flex-wrap" data-hero-cta>

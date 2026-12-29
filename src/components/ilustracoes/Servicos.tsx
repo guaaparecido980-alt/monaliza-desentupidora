@@ -151,6 +151,78 @@ function Fossa({ className }: P) {
   );
 }
 
+function Rede({ className }: P) {
+  return (
+    <Svg className={className} rotulo="Rede de esgoto com várias caixas de inspeção ligadas até a rua">
+      <path className="t2" d="M8 50 H232" />
+      <text className="cota" x="10" y="44">PISO</text>
+      <path className="t" d="M30 50 v28 h30 v-28 M110 50 v34 h30 v-34" />
+      <text className="cota" x="30" y="98">CX. 1</text>
+      <text className="cota" x="110" y="104">CX. 2</text>
+      <Cano d="M60 72 L110 78 M140 80 L232 90" w={14} />
+      <Cano d="M12 66 L30 68" w={10} />
+      <path className="agua" d="M64 72 L106 77" data-fluxo />
+      <path className="agua" d="M146 81 L224 89" data-fluxo />
+      <path className="t" d="M196 50 V30 h28" />
+      <text className="cota" x="150" y="24">REDE DA RUA</text>
+      <path className="t" d="M150 140 h60 m-5 -4 l5 4 -5 4" />
+      <text className="cota" x="20" y="146">TRECHO A TRECHO</text>
+    </Svg>
+  );
+}
+
+function Calha({ className }: P) {
+  return (
+    <Svg className={className} rotulo="Telhado com calha e condutor de água da chuva até a caixa pluvial">
+      <path className="t" d="M20 70 L110 24 L200 70" />
+      <path className="t" d="M196 70 h26 v12 h-26 z" />
+      <text className="cota" x="150" y="62">CALHA</text>
+      <rect x="198" y="72" width="22" height="6" fill="var(--color-sinal)" opacity=".85" data-acumulo />
+      <text className="cota" x="150" y="96">FOLHAS</text>
+      <Cano d="M214 82 V150 H150" w={12} />
+      <path className="t" d="M110 150 v-18 h40 v26 h-40 z" />
+      <text className="cota" x="70" y="174">CX. PLUVIAL</text>
+      <path className="agua" d="M214 90 V144" data-fluxo />
+      <path className="t" d="M40 30 l-6 12 M60 22 l-6 12 M80 14 l-6 12" />
+    </Svg>
+  );
+}
+
+function Camera({ className }: P) {
+  return (
+    <Svg className={className} rotulo="Câmera de inspeção dentro do cano mostrando o ponto entupido">
+      <path className="t" d="M8 58 H232 M8 122 H232" />
+      <path className="t" d="M8 90 H96" strokeWidth="4" />
+      <path className="t" d="M96 80 h26 v20 h-26 z" />
+      <circle className="t" cx="126" cy="90" r="5" />
+      <path className="t2" d="M131 80 L190 64 M131 100 L190 116" strokeDasharray="4 3" />
+      <rect x="196" y="62" width="14" height="56" fill="var(--color-sinal)" opacity=".85" data-acumulo />
+      <text className="cota" x="176" y="140">OBSTRUÇÃO</text>
+      <text className="cota" x="76" y="140">CÂMERA</text>
+      <text className="cota" x="10" y="48">CABO · METRAGEM</text>
+    </Svg>
+  );
+}
+
+function Predio({ className }: P) {
+  return (
+    <Svg className={className} rotulo="Prédio em corte com coluna de esgoto descendo até a caixa do térreo">
+      <path className="t" d="M40 20 H150 V150 H40 Z" />
+      <path className="t2" d="M40 52 H150 M40 84 H150 M40 116 H150" />
+      <text className="cota" x="46" y="44">3º</text>
+      <text className="cota" x="46" y="76">2º</text>
+      <text className="cota" x="46" y="108">1º</text>
+      <Cano d="M126 24 V150 H200" w={12} />
+      <path className="t" d="M100 46 L120 46 M100 78 L120 78 M100 110 L120 110" />
+      <path className="agua" d="M126 30 V146" data-fluxo />
+      <path className="t" d="M200 150 v-22 h30 v22" />
+      <text className="cota" x="172" y="120">CX. GERAL</text>
+      <path className="t2" d="M8 150 H232" />
+      <text className="cota" x="156" y="40">COLUNA</text>
+    </Svg>
+  );
+}
+
 const mapa: Record<IlustracaoChave, (p: P) => React.ReactElement> = {
   esgoto: Esgoto,
   pia: Pia,
@@ -159,6 +231,10 @@ const mapa: Record<IlustracaoChave, (p: P) => React.ReactElement> = {
   gordura: Gordura,
   hidrojato: Hidrojato,
   fossa: Fossa,
+  rede: Rede,
+  calha: Calha,
+  camera: Camera,
+  predio: Predio,
 };
 
 export function IlustracaoServico({ chave, className }: { chave: IlustracaoChave; className?: string }) {

@@ -44,7 +44,11 @@ export type IlustracaoChave =
   | "ralo"
   | "gordura"
   | "hidrojato"
-  | "fossa";
+  | "fossa"
+  | "rede"
+  | "calha"
+  | "camera"
+  | "predio";
 
 const msg = (servico: string) =>
   `Olá! Vim pelo site da Monaliza e preciso de ${servico}. Pode me passar um orçamento?`;
@@ -610,6 +614,321 @@ export const servicos: Servico[] = [
     mensagemWhatsApp: msg("limpeza de fossa"),
     ilustracao: "fossa",
     palavraChave: "limpa fossa Curitiba",
+  },
+  {
+    slug: "limpeza-de-rede-de-esgoto",
+    nome: "Limpeza de rede de esgoto",
+    nomeCurto: "Rede de esgoto",
+    tituloSeo: "Limpeza de rede de esgoto em Curitiba e região",
+    descricaoSeo:
+      "Limpeza da rede de esgoto de casas, prédios e empresas em Curitiba. Tiramos gordura, lodo e resíduo da tubulação antes que ela entupa. Valor combinado antes.",
+    h1: "Limpeza de rede de esgoto",
+    problema: "Rede que entope de novo, cheiro constante, tubulação tomada por gordura e lodo.",
+    resumo:
+      "Não é só abrir um entupimento: é limpar a rede inteira, trecho a trecho, para o esgoto voltar a correr com folga e o problema parar de se repetir.",
+    intro: [
+      "Toda tubulação de esgoto acumula alguma coisa com o tempo: gordura que endurece na parede do cano, lodo que assenta nas partes mais baixas, areia, resto de obra. No começo ninguém percebe. Depois o esgoto passa a descer mais devagar, o cheiro aparece nas caixas e, um dia, vem o entupimento. Desentupir resolve aquele dia; limpar a rede resolve o motivo.",
+      "Na limpeza de rede, a Monaliza percorre a tubulação pelas caixas de inspeção e tira o que está grudado e acumulado, de ponta a ponta, até a saída para a rua. Atendemos casas, prédios, comércios e indústrias em Curitiba e região metropolitana, 24 horas.",
+    ],
+    resolve: [
+      "Rede que já foi desentupida e voltou a entupir",
+      "Tubulação com camada de gordura ou crosta nas paredes",
+      "Caixas de inspeção com lodo, areia ou resto de obra",
+      "Cheiro de esgoto que volta mesmo com tudo escoando",
+      "Limpeza antes de ocupar um imóvel novo ou depois de uma reforma",
+    ],
+    sinais: [
+      "O mesmo ponto entope de novo poucas semanas depois",
+      "Caixas de inspeção sempre cheias até perto da tampa",
+      "Esgoto descendo devagar em vários pontos, mesmo sem entupir de vez",
+      "Imóvel antigo em que ninguém sabe quando a rede foi limpa",
+    ],
+    procedimento: [
+      {
+        titulo: "Mapa da rede",
+        texto:
+          "O técnico abre as caixas de inspeção e segue o caminho do esgoto para saber por onde a rede passa, onde estão os acessos e quais trechos estão mais carregados.",
+      },
+      {
+        titulo: "Valor antes de começar",
+        texto: "Com a rede avaliada, você recebe a explicação e o valor. O serviço só começa com a sua aprovação.",
+      },
+      {
+        titulo: "Limpeza trecho a trecho",
+        texto:
+          "A limpeza é feita por dentro do cano, de caixa em caixa, com o método certo para o tipo de resíduo, como o jato de água em alta pressão para gordura e crosta.",
+      },
+      {
+        titulo: "Teste e caixas limpas",
+        texto:
+          "No fim, a água corre pela rede para conferir o fluxo, as caixas ficam limpas e fechadas, e você recebe uma orientação sobre quando repetir a limpeza.",
+      },
+    ],
+    prevencao: {
+      titulo: "Para a rede ficar limpa por mais tempo",
+      itens: [
+        "Mantenha a caixa de gordura limpa: quando ela enche, a gordura passa direto para a rede.",
+        "Depois de obra ou reforma, peça uma limpeza: areia e cimento assentam no fundo do cano.",
+        "Em prédios, comércios e indústrias, uma limpeza preventiva programada sai mais barata que um entupimento de emergência.",
+      ],
+    },
+    publico: "Residências, condomínios, comércios e indústrias.",
+    faq: [
+      {
+        pergunta: "Qual a diferença entre desentupir e limpar a rede?",
+        resposta:
+          "Desentupir abre a passagem no ponto que travou. A limpeza de rede tira o que está acumulado ao longo da tubulação, para que ela não volte a entupir logo depois.",
+      },
+      {
+        pergunta: "Precisa quebrar alguma coisa?",
+        resposta:
+          "Normalmente não. A limpeza é feita pelas caixas de inspeção que já existem. Se faltar acesso em algum trecho, isso é explicado antes, com o valor, e você decide.",
+      },
+      {
+        pergunta: "Vocês atendem empresas e condomínios?",
+        resposta: "Sim. Atendemos casas, condomínios, comércios e indústrias em Curitiba e região, 24 horas.",
+      },
+    ],
+    relacionados: ["hidrojateamento", "desentupimento-de-esgoto", "inspecao-com-camera"],
+    mensagemWhatsApp: msg("limpeza de rede de esgoto"),
+    ilustracao: "rede",
+    palavraChave: "limpeza de rede de esgoto Curitiba",
+  },
+  {
+    slug: "desentupimento-de-calha-e-rede-pluvial",
+    nome: "Desentupimento de calha e rede pluvial",
+    nomeCurto: "Calha e pluvial",
+    tituloSeo: "Desentupimento de calha e rede pluvial em Curitiba",
+    descricaoSeo:
+      "Calha transbordando, ralo de chuva parado ou quintal alagando? Desentupimos calha, condutor e rede de água da chuva em Curitiba e região, 24 horas.",
+    h1: "Desentupimento de calha e rede pluvial",
+    problema: "Calha transbordando, ralo de chuva parado, quintal ou garagem alagando quando chove.",
+    resumo:
+      "A água da chuva tem caminho próprio: calha, condutor, ralos e caixas pluviais. Quando esse caminho entope, a água procura outro, e quase sempre é por dentro de casa.",
+    intro: [
+      "Folha, galho, barro e ninho de passarinho vão se juntando na calha e no condutor sem ninguém ver. Aí chega a primeira chuva forte: a água transborda pela beira do telhado, escorre pela parede, alaga a garagem ou volta pelo ralo do quintal. Muitas vezes a infiltração na parede começa justamente aí.",
+      "A Monaliza desentope a calha, o condutor que desce do telhado, os ralos e as caixas de água da chuva até a saída, para a água voltar a ir embora pelo caminho certo. Atendemos casas, prédios, galpões e comércios em Curitiba e região, 24 horas.",
+    ],
+    resolve: [
+      "Calha transbordando em dia de chuva",
+      "Condutor (cano que desce do telhado) entupido",
+      "Ralo de quintal, garagem ou área externa que não escoa",
+      "Caixa pluvial cheia de barro e folhas",
+      "Rede de água da chuva de prédio ou galpão obstruída",
+    ],
+    sinais: [
+      "Água caindo pela beira do telhado em vez de descer pelo condutor",
+      "Poça que demora a sumir no quintal ou na garagem depois da chuva",
+      "Mancha de umidade na parede perto do condutor",
+      "Barulho de água empoçada na calha ou plantas crescendo nela",
+    ],
+    procedimento: [
+      {
+        titulo: "Achar onde a água para",
+        texto:
+          "O técnico confere calha, condutores, ralos e caixas pluviais para saber em que ponto a água da chuva deixa de correr.",
+      },
+      {
+        titulo: "Valor antes",
+        texto: "Você recebe a explicação do que foi encontrado e o valor antes de qualquer serviço.",
+      },
+      {
+        titulo: "Desentupimento do caminho todo",
+        texto:
+          "Retiramos folhas, barro e resíduos da calha e desobstruímos o condutor, os ralos e a rede até a saída, com o método adequado para cada trecho.",
+      },
+      {
+        titulo: "Teste com água",
+        texto: "Jogamos água na calha e nos ralos para conferir que tudo escoa antes de ir embora.",
+      },
+    ],
+    prevencao: {
+      titulo: "Para a calha não entupir na próxima chuva",
+      itens: [
+        "Se há árvores perto do telhado, limpe a calha antes da época de chuva.",
+        "Uma tela na boca do condutor segura folhas e galhos.",
+        "Não use o ralo de chuva para jogar entulho, terra ou água de lavar o carro com barro.",
+      ],
+    },
+    publico: "Residências, condomínios, galpões e comércios.",
+    faq: [
+      {
+        pergunta: "Rede pluvial é a mesma coisa que esgoto?",
+        resposta:
+          "Não. A rede pluvial leva só água da chuva; o esgoto leva o que sai de pias, vasos e chuveiros. São caminhos separados, e os dois podem entupir.",
+      },
+      {
+        pergunta: "Vocês sobem no telhado?",
+        resposta:
+          "O acesso à calha é avaliado na visita. Se houver alguma limitação de acesso, isso é explicado antes, junto com o valor.",
+      },
+      {
+        pergunta: "Atendem durante a chuva, à noite?",
+        resposta: "Sim. O atendimento da Monaliza funciona 24 horas, todos os dias.",
+      },
+    ],
+    relacionados: ["desentupimento-de-ralo", "limpeza-de-rede-de-esgoto", "hidrojateamento"],
+    mensagemWhatsApp: msg("desentupimento de calha ou rede pluvial"),
+    ilustracao: "calha",
+    palavraChave: "desentupimento de calha Curitiba",
+  },
+  {
+    slug: "inspecao-com-camera",
+    nome: "Inspeção de tubulação com câmera",
+    nomeCurto: "Inspeção com câmera",
+    tituloSeo: "Inspeção de tubulação com câmera em Curitiba",
+    descricaoSeo:
+      "Entupimento que sempre volta ou cano que você não sabe onde passa? Inspeção com câmera dentro da tubulação em Curitiba e região, sem quebrar para procurar.",
+    h1: "Inspeção de tubulação com câmera",
+    problema: "Entupimento que sempre volta, suspeita de cano quebrado, rede sem planta.",
+    resumo:
+      "Uma câmera entra pelo cano e mostra o que está lá dentro: onde está o entupimento, se tem raiz, se o cano está quebrado ou amassado. Você vê antes de decidir.",
+    intro: [
+      "Tem entupimento que é desfeito e volta. Tem cano que ninguém sabe por onde passa. E tem a dúvida de sempre: precisa quebrar ou não? Sem enxergar por dentro, a resposta é chute, e chute em tubulação costuma virar piso quebrado no lugar errado.",
+      "Na inspeção com câmera, a Monaliza leva a câmera por dentro da tubulação, a partir das caixas e acessos que já existem, e mostra o que há no caminho: acúmulo, raiz, objeto preso, cano rompido ou desencaixado. Atendemos casas, prédios, comércios e indústrias em Curitiba e região.",
+    ],
+    resolve: [
+      "Entupimento que volta mesmo depois de desentupido",
+      "Suspeita de cano quebrado, amassado ou desencaixado",
+      "Raiz de árvore entrando na tubulação",
+      "Objeto preso que não sai com desentupimento comum",
+      "Saber por onde a rede passa antes de uma reforma ou compra de imóvel",
+    ],
+    sinais: [
+      "Já desentupiu o mesmo ponto mais de uma vez",
+      "Afundamento ou umidade no piso por cima do caminho do cano",
+      "Esgoto voltando sem motivo aparente",
+      "Ninguém sabe onde ficam os canos do imóvel",
+    ],
+    procedimento: [
+      {
+        titulo: "Escolha do acesso",
+        texto: "O técnico escolhe por qual caixa ou abertura a câmera vai entrar, sem quebrar nada para isso.",
+      },
+      {
+        titulo: "Valor antes",
+        texto: "Você recebe o valor da inspeção antes de começar.",
+      },
+      {
+        titulo: "Câmera dentro do cano",
+        texto:
+          "A câmera percorre a tubulação e mostra, na hora, o estado do cano e o que está no caminho. Você pode acompanhar junto.",
+      },
+      {
+        titulo: "O que fazer em seguida",
+        texto:
+          "Com o problema visto, o técnico explica a solução: desentupimento, limpeza da rede ou, se o cano estiver rompido, o ponto exato que precisa de reparo.",
+      },
+    ],
+    prevencao: {
+      titulo: "Quando vale fazer uma inspeção",
+      itens: [
+        "Antes de comprar ou reformar um imóvel antigo.",
+        "Depois do segundo entupimento no mesmo ponto.",
+        "Quando há árvores grandes perto do caminho do esgoto.",
+      ],
+    },
+    publico: "Residências, condomínios, comércios e indústrias.",
+    faq: [
+      {
+        pergunta: "A inspeção já desentope o cano?",
+        resposta:
+          "A inspeção serve para ver o problema. Com ele localizado, o técnico explica o serviço indicado e o valor, e você decide se faz na sequência.",
+      },
+      {
+        pergunta: "Precisa quebrar para a câmera entrar?",
+        resposta: "Não. A câmera entra pelas caixas de inspeção e acessos que já existem no imóvel.",
+      },
+      {
+        pergunta: "Serve para achar vazamento de água?",
+        resposta:
+          "Não. A inspeção da Monaliza é para tubulação de esgoto e de água da chuva: entupimento, raiz, cano quebrado ou desencaixado.",
+      },
+    ],
+    relacionados: ["desentupimento-de-esgoto", "limpeza-de-rede-de-esgoto", "hidrojateamento"],
+    mensagemWhatsApp: msg("inspeção de tubulação com câmera"),
+    ilustracao: "camera",
+    palavraChave: "inspeção de tubulação com câmera Curitiba",
+  },
+  {
+    slug: "desentupimento-para-condominios-e-empresas",
+    nome: "Desentupimento para condomínios e empresas",
+    nomeCurto: "Condomínios e empresas",
+    tituloSeo: "Desentupidora para condomínios e empresas em Curitiba",
+    descricaoSeo:
+      "Desentupimento, limpeza de rede, caixa de gordura e fossa para condomínios, restaurantes, comércios e indústrias em Curitiba. 24 horas e manutenção preventiva.",
+    h1: "Desentupimento para condomínios e empresas",
+    problema: "Coluna de prédio entupida, cozinha industrial parada, rede de empresa sem manutenção.",
+    resumo:
+      "Em prédio, restaurante ou indústria, um entupimento atinge muita gente de uma vez. Atendemos a emergência e também a manutenção preventiva, para ela não acontecer.",
+    intro: [
+      "Quando a coluna de esgoto de um prédio entope, não é um apartamento que sofre: são todos os que estão abaixo do ponto travado. Num restaurante, a caixa de gordura cheia pode parar a cozinha no meio do serviço. Numa indústria, uma rede parada atrasa a produção. Nesses lugares, o entupimento custa mais que o serviço.",
+      "A Monaliza atende síndicos, administradoras, restaurantes, comércios e indústrias em Curitiba e região com todos os serviços de desentupimento: coluna e rede de esgoto, caixa de gordura, fossa, hidrojateamento, rede pluvial e inspeção com câmera. Atendemos a emergência 24 horas e também combinamos manutenção preventiva.",
+    ],
+    resolve: [
+      "Coluna de esgoto de prédio entupida",
+      "Caixa de gordura de restaurante ou cozinha industrial cheia",
+      "Rede de esgoto de empresa ou galpão parada",
+      "Fossa de prédio, hospital ou indústria cheia",
+      "Manutenção preventiva da rede, das caixas e da fossa",
+    ],
+    sinais: [
+      "Moradores de andares diferentes reclamando do mesmo problema",
+      "Cheiro de esgoto na garagem, no hall ou na área da cozinha",
+      "Caixa de gordura que enche cada vez mais rápido",
+      "Entupimentos repetidos e sem manutenção programada",
+    ],
+    procedimento: [
+      {
+        titulo: "Atendimento da emergência",
+        texto:
+          "Se o problema já está acontecendo, a prioridade é liberar o esgoto e proteger as áreas comuns e as unidades afetadas.",
+      },
+      {
+        titulo: "Valor antes, por escrito",
+        texto:
+          "O síndico ou responsável recebe a explicação do que foi encontrado e o valor antes de começar, para aprovar e repassar a quem precisar.",
+      },
+      {
+        titulo: "Serviço com o mínimo de transtorno",
+        texto:
+          "A equipe trabalha pelas caixas e acessos existentes, combina o horário com a portaria ou a gerência e deixa as áreas usadas limpas.",
+      },
+      {
+        titulo: "Plano de manutenção",
+        texto:
+          "Se fizer sentido, propomos uma rotina de limpeza preventiva da rede, da caixa de gordura e da fossa, para evitar a próxima emergência.",
+      },
+    ],
+    prevencao: {
+      titulo: "Para o prédio ou a empresa não parar",
+      itens: [
+        "Combine limpezas periódicas da caixa de gordura, principalmente em restaurantes e condomínios grandes.",
+        "Avise os moradores ou funcionários sobre o que não vai no vaso e na pia (óleo, lenço umedecido, absorvente).",
+        "Registre a data de cada limpeza e serviço feito, para saber quando repetir.",
+      ],
+    },
+    publico: "Condomínios, administradoras, restaurantes, comércios, hospitais e indústrias.",
+    faq: [
+      {
+        pergunta: "Vocês atendem fora do horário comercial?",
+        resposta: "Sim. O atendimento funciona 24 horas, todos os dias, inclusive fim de semana e feriado.",
+      },
+      {
+        pergunta: "Fazem manutenção preventiva programada?",
+        resposta:
+          "Sim. A frequência e o que entra na manutenção são combinados com o síndico ou a empresa depois de avaliar o local.",
+      },
+      {
+        pergunta: "O síndico recebe o valor antes?",
+        resposta:
+          "Sim. Nada começa sem o valor apresentado e aprovado pelo responsável.",
+      },
+    ],
+    relacionados: ["desentupimento-de-esgoto", "limpeza-de-caixa-de-gordura", "limpeza-de-rede-de-esgoto"],
+    mensagemWhatsApp: msg("atendimento para condomínio ou empresa"),
+    ilustracao: "predio",
+    palavraChave: "desentupidora para condomínio Curitiba",
   },
 ];
 
